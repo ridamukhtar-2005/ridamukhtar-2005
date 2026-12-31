@@ -10,6 +10,13 @@ I'm exploring Bioinformatics and computational biology through practical learnin
 - Human Genetics
 - DNA & Protein Analysis
 
+## Skills & Learning
+- Biological Data Retrieval
+- DNA Sequence Analysis
+- Protein Sequence Analysis
+- Protein Structure Exploration
+- Biological Database Research
+
 ### Tools & Databases
 - NCBI
 - UniProt
