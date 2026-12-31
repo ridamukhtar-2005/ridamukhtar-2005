@@ -29,5 +29,13 @@ BIOCODE INNOVATORS – Applied Bioinformatics & Structural Analysis Internship.
 ### Goal
 To build practical research and data analysis skills in Bioinformatics.
 
-## My Work
-- [BIOCODE INNOVATORS – Bioinformatics Internship](https://github.com/ridamukhtar-2005/BIOCODE-INNOVATORS-Bioinformatics-Internship)
+## Featured Project
+
+### BIOCODE INNOVATORS – Bioinformatics Internship
+
+- Organism: Homo sapiens
+- Research Topic: Type 2 Diabetes Mellitus
+- Protein studied: TCF7L2
+- Databases: NCBI, UniProt, PDB
+
+[View Internship Repository](https://github.com/ridamukhtar-2005/BIOCODE-INNOVATORS-Bioinformatics-Internship)
