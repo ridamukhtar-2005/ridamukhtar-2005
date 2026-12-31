@@ -21,3 +21,6 @@ BIOCODE INNOVATORS – Applied Bioinformatics & Structural Analysis Internship.
 
 ### Goal
 To build practical research and data analysis skills in Bioinformatics.
+
+## My Work
+- [BIOCODE INNOVATORS – Bioinformatics Internship](https://github.com/ridamukhtar-2005/BIOCODE-INNOVATORS-Bioinformatics-Internship)
