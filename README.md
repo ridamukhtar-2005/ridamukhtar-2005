@@ -23,6 +23,9 @@ I'm exploring Bioinformatics and computational biology through practical learnin
 - Protein Data Bank (PDB)
 - GitHub
 
+## Education
+BS Biotechnology
+
 ### Internship
 BIOCODE INNOVATORS – Applied Bioinformatics & Structural Analysis Internship.
 
