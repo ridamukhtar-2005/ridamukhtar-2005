@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Rida Mukhtar!
 
-<!--
-**ridamukhtar-2005/ridamukhtar-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Bioinformatics Researcher
 
-Here are some ideas to get you started:
+I'm exploring Bioinformatics and computational biology through practical learning and projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+- Bioinformatics
+- Computational Biology
+- Human Genetics
+- DNA & Protein Analysis
+
+### Tools & Databases
+- NCBI
+- UniProt
+- Protein Data Bank (PDB)
+- GitHub
+
+### Internship
+BIOCODE INNOVATORS – Applied Bioinformatics & Structural Analysis Internship.
+
+### Goal
+To build practical research and data analysis skills in Bioinformatics.
